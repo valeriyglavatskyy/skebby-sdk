@@ -2,7 +2,7 @@
 
 A comprehensive, production-ready Python SDK for the [Skebby SMS API](https://www.skebby.com/). This library provides a clean, intuitive interface to all Skebby REST API endpoints with full support for authentication, SMS operations, contacts management, templates, subaccounts, and more.
 
-[![Python Version](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python Version](https://img.shields.io/badge/python-3.6%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---
@@ -42,7 +42,7 @@ pip install skebby-sdk
 
 **Install from source:**
 ```bash
-git clone https://github.com/yourusername/skebby-sdk.git
+git clone https://github.com/valeriyglavatskyy/skebby-sdk.git
 cd skebby-sdk
 pip install -e .
 ```
@@ -673,7 +673,7 @@ Contributions are welcome! Please follow these steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/skebby-sdk.git
+git clone https://github.com/valeriyglavatskyy/skebby-sdk.git
 cd skebby-sdk
 
 # Install in development mode
@@ -698,8 +698,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - [Skebby Website](https://www.skebby.com/)
 - [Official API Documentation](https://developers.skebby.it/)
-- [GitHub Repository](https://github.com/yourusername/skebby-sdk)
-- [Issue Tracker](https://github.com/yourusername/skebby-sdk/issues)
+- [GitHub Repository](https://github.com/valeriyglavatskyy/skebby-sdk)
+- [Issue Tracker](https://github.com/valeriyglavatskyy/skebby-sdk/issues)
 
 ---
 

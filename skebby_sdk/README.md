@@ -42,7 +42,7 @@ pip install skebby-sdk
 
 **Install from source:**
 ```bash
-git clone https://github.com/yourusername/skebby-sdk.git
+git clone https://github.com/valeriyglavatskyy/skebby-sdk.git
 cd skebby-sdk
 pip install -e .
 ```
@@ -673,7 +673,7 @@ Contributions are welcome! Please follow these steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/skebby-sdk.git
+git clone https://github.com/valeriyglavatskyy/skebby-sdk.git
 cd skebby-sdk
 
 # Install in development mode
@@ -698,8 +698,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - [Skebby Website](https://www.skebby.com/)
 - [Official API Documentation](https://developers.skebby.it/)
-- [GitHub Repository](https://github.com/yourusername/skebby-sdk)
-- [Issue Tracker](https://github.com/yourusername/skebby-sdk/issues)
+- [GitHub Repository](https://github.com/valeriyglavatskyy/skebby-sdk)
+- [Issue Tracker](https://github.com/valeriyglavatskyy/skebby-sdk/issues)
 
 ---
 
