@@ -1,0 +1,20 @@
+# Include documentation and license files
+include README.md
+include LICENSE
+include requirements.txt
+include requirements-dev.txt
+
+# Include package data
+recursive-include skebby_sdk *.py
+recursive-include skebby_sdk *.md
+
+# Exclude unnecessary files
+exclude demo.py
+exclude example_blacklist.py
+exclude test_sdk_structure.py
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
+recursive-exclude * .DS_Store
+recursive-exclude .venv *
+recursive-exclude .git *
+recursive-exclude .github *

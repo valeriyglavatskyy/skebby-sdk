@@ -1,0 +1,15 @@
+# Include runtime dependencies
+-r requirements.txt
+
+# Testing
+pytest>=6.0
+pytest-cov>=2.10
+
+# Code quality
+black>=21.0
+flake8>=3.8
+mypy>=0.900
+
+# Publishing
+twine>=3.4
+build>=0.7
